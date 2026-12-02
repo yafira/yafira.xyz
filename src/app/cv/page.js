@@ -403,11 +403,19 @@ export default function CVPage() {
             </div>
             <div className="cv-item">
               <div className="cv-meta">
-                <div className="cv-title">every thing computer</div>
+                <div className="cv-title">
+                  <a
+                    href="https://everythingcomputer.era.world/exhibit#work=the-soft-computer-mini-travel-edition"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    every thing computer
+                  </a>
+                </div>
                 <span className="cv-date">oct – nov</span>
               </div>
               <div className="cv-org">
-                <span className="cv-keep">tiat gallery ·</span>{" "}
+                <span className="cv-keep">era x tiat gallery ·</span>{" "}
                 <span className="cv-keep">san francisco, ca</span>
               </div>
               <div className="cv-more">
