@@ -335,14 +335,14 @@ export default function Portfolio() {
               ))}
             </div>
             <div className="spotlight-links">
-              {spotlightProject.links.demo && (
+              {(spotlightProject.links.live || spotlightProject.links.demo) && (
                 <a
-                  href={spotlightProject.links.demo}
+                  href={spotlightProject.links.live || spotlightProject.links.demo}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="spotlight-link"
                 >
-                  demo ↗
+                  {spotlightProject.links.live ? "live ↗" : "demo ↗"}
                 </a>
               )}
               {spotlightProject.links.code && (
