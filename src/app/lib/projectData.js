@@ -232,7 +232,7 @@ export const rdWork = [
     tags: ["simulation", "circuits", "e-textiles", "web tooling", "frontend"],
     disciplines: ["code", "hardware"],
     links: {
-      demo: "https://tinkerthread.netlify.app/",
+      demo: "https://www.electrocutelab.com/tinkerthread/",
       code: "https://github.com/yafira/tinker-thread",
     },
   },
