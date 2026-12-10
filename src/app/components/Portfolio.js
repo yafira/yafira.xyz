@@ -385,7 +385,10 @@ export default function Portfolio() {
           <MagnetDot />
         </span>
         <h2 className="work-section-heading work-more-heading">
-          <span aria-hidden="true">more projects! ━☆ﾟ.*･｡ﾟ҉̛</span>
+          <span aria-hidden="true">
+            more projects!{" "}
+            <span className="deco-ornament">━☆ﾟ.*･｡ﾟ҉̛</span>
+          </span>
         </h2>
 
         {/* light/dark: filter pills + drawer. reader mode hides this via CSS. */}
