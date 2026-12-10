@@ -5016,6 +5016,25 @@ span {
   display: none !important;
 }
 
+/* reader mode: the web and physical computing lists become one list
+   with equal spacing. every card gets the same top and bottom padding,
+   and its inner blocks add none of their own. */
+[data-theme="accessible"] .projects-grid.secondary {
+  max-width: 720px !important;
+  margin: 0 auto !important;
+}
+[data-theme="accessible"] .projects-grid.secondary .project-box {
+  padding-top: 1.25rem !important;
+  padding-bottom: 1.25rem !important;
+  border-bottom: none !important;
+}
+[data-theme="accessible"] .projects-grid.secondary .project-box > :nth-child(2),
+[data-theme="accessible"] .projects-grid.secondary .project-box > :last-child {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
 @media (max-width: 860px) {
   .spotlight {
     flex-direction: column;
