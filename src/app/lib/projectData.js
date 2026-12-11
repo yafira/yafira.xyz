@@ -68,7 +68,7 @@ export const featuredWork = [
       "the knotwork graph: channels as large dots with their blocks around them, joined by pink knot lines where they share a block",
     category: "code",
     description:
-      "A network graph of my are.na channels. Each channel is a node, each block a small dot around it, and a pink knot joins any two channels that hold the same block. Includes a year timeline, a searchable index, channel pages that show who else keeps each block, drift, which moves through one block at a time, and a light and dark theme.",
+      "A network graph of my are.na channels. Each channel is a node, each block a small dot around it, and a pink knot joins any two channels that hold the same block. Includes a year timeline, a searchable index, channel pages that show who else keeps each block, drift, which moves through one block at a time, and a light and dark theme. Anyone can also make a sample map of their own public channels.",
     stack: "Next.js · Canvas · are.na API",
     tags: ["data visualization", "interactive", "web tooling"],
     disciplines: ["design", "code"],
@@ -81,7 +81,7 @@ export const featuredWork = [
       problem:
         "are.na shows each channel as a list, so it's hard to see how my channels overlap, or which blocks keep turning up in more than one place.",
       approach:
-        "It is a network graph: each channel is a node and each block a small dot around it. When two channels hold the same block, a pink line joins them, so shared blocks become knots. The layout is force-directed, so the nodes push apart and pull together until they settle, and it is drawn on canvas. A timeline filters channels by the year they were made, a searchable index sorts them, and drift walks through one block at a time. Data comes from the are.na API, cached hourly, with a snapshot for thumbnails.",
+        "It is a network graph: each channel is a node and each block a small dot around it. When two channels hold the same block, a pink line joins them, so shared blocks become knots. The layout is force-directed, so the nodes push apart and pull together until they settle, and it is drawn on canvas. A timeline filters channels by the year they were made, a searchable index sorts them, and drift walks through one block at a time. Data comes from the are.na API, cached hourly, with a snapshot for thumbnails. Anyone can enter a username to build a sample map of their public channels, saved as a private file in Vercel Blob.",
       result:
         "A live site that maps 26 channels and 972 blocks, at knotwork.",
     },
