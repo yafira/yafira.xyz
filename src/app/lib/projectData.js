@@ -193,6 +193,22 @@ export const secondaryWork = [
       web: "https://itp.nyu.edu/esp#/",
     },
   },
+  {
+    title: "knotwork",
+    imageUrl: "/assets/knotwork.png",
+    imageAlt:
+      "the knotwork graph: channels as large dots with their blocks around them, joined by pink knot lines where they share a block",
+    category: "code",
+    description:
+      "A map of my are.na channels. Each channel is a node, each block a small dot around it, and a pink knot joins any two channels that hold the same block. Includes a year timeline, a searchable index, and drift, a view that moves through one block at a time.",
+    stack: "Next.js · Canvas · are.na API",
+    tags: ["data visualization", "interactive", "web tooling"],
+    disciplines: ["design", "code"],
+    links: {
+      web: "https://knot-work.vercel.app",
+      code: "https://github.com/yafira/knotwork",
+    },
+  },
 ];
 
 // a single standalone showcase, not part of any grid — deliberately
