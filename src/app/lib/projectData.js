@@ -68,7 +68,7 @@ export const featuredWork = [
       "the knotwork graph: channels as large dots with their blocks around them, joined by pink knot lines where they share a block",
     category: "code",
     description:
-      "A network graph of my are.na channels. Each channel is a node, each block a small dot around it, and a pink knot joins any two channels that hold the same block. Includes a year timeline, a searchable index, channel pages that show who else keeps each block, drift, which moves through one block at a time, and a light and dark theme. Anyone can also make a sample map of their own public channels.",
+      "A network graph of my are.na channels, where a pink knot joins any two channels that share a block. Includes a timeline, an index, drift, and a light and dark theme. Anyone can also make a sample map of their own.",
     stack: "Next.js · Canvas · are.na API",
     tags: ["data visualization", "interactive", "web tooling"],
     disciplines: ["design", "code"],
