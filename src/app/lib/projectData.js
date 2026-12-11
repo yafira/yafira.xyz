@@ -116,28 +116,6 @@ export const featuredWork = [
 
 export const secondaryWork = [
   {
-    title: "alt-loom",
-    imageUrl: "/assets/alt-loom.gif",
-    category: "code",
-    description:
-      "An accessibility audit tool that flags missing or weak alt text in pasted HTML, then drafts candidates using a word-level Markov chain — the same technique behind ribbon_logic and PetalByte.",
-    stack: "Vanilla JavaScript · Markov chains",
-    tags: ["accessibility", "generative text", "web tooling"],
-    disciplines: ["design", "code"],
-    links: {
-      web: "https://www.electrocutelab.com/altloom/",
-      code: "https://github.com/yafira/alt-loom",
-    },
-    process: {
-      problem:
-        "Alt-text checkers either need to crawl a live URL (permission and CORS headaches) or lean on a vision model to actually see the image — an API dependency and a cost. Most just flag the gap and leave the blank field, which is exactly the moment someone tired types 'image' and moves on.",
-      approach:
-        "Runs entirely on pasted markup, no crawling: parses the HTML client-side and flags missing alt, alt that's just the filename, and single-word alt as a general rule rather than a fixed list of bad words, so 'chart' and 'logo' both get caught, not just the obvious ones. For each flag, pulls whatever text context already exists — a figcaption, a title attribute, the filename itself — and runs it through an actual order-2 Markov chain trained on alt-text sentence structures to draft candidates. The tool says plainly, in its own UI, that it reads text and not pixels — drafts are a starting point, never a description to trust blindly.",
-      result:
-        "A standalone accessibility tool that also makes the case that the generative-text practice and the engineering-rigor practice aren't two different skills.",
-    },
-  },
-  {
     title: "cache",
     imageUrl: "/assets/cache.gif",
     category: "code",
@@ -181,6 +159,28 @@ export const secondaryWork = [
       web: "https://www.electrocutelab.com/fluoro/",
       npm: "https://www.npmjs.com/package/fluoro-riso",
       code: "https://github.com/yafira/fluoro",
+    },
+  },
+  {
+    title: "alt-loom",
+    imageUrl: "/assets/alt-loom.gif",
+    category: "code",
+    description:
+      "An accessibility audit tool that flags missing or weak alt text in pasted HTML, then drafts candidates using a word-level Markov chain — the same technique behind ribbon_logic and PetalByte.",
+    stack: "Vanilla JavaScript · Markov chains",
+    tags: ["accessibility", "generative text", "web tooling"],
+    disciplines: ["design", "code"],
+    links: {
+      web: "https://www.electrocutelab.com/altloom/",
+      code: "https://github.com/yafira/alt-loom",
+    },
+    process: {
+      problem:
+        "Alt-text checkers either need to crawl a live URL (permission and CORS headaches) or lean on a vision model to actually see the image — an API dependency and a cost. Most just flag the gap and leave the blank field, which is exactly the moment someone tired types 'image' and moves on.",
+      approach:
+        "Runs entirely on pasted markup, no crawling: parses the HTML client-side and flags missing alt, alt that's just the filename, and single-word alt as a general rule rather than a fixed list of bad words, so 'chart' and 'logo' both get caught, not just the obvious ones. For each flag, pulls whatever text context already exists — a figcaption, a title attribute, the filename itself — and runs it through an actual order-2 Markov chain trained on alt-text sentence structures to draft candidates. The tool says plainly, in its own UI, that it reads text and not pixels — drafts are a starting point, never a description to trust blindly.",
+      result:
+        "A standalone accessibility tool that also makes the case that the generative-text practice and the engineering-rigor practice aren't two different skills.",
     },
   },
   {
