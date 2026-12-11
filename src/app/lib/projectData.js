@@ -75,6 +75,7 @@ export const featuredWork = [
     links: {
       web: "https://knot-work.vercel.app",
       code: "https://github.com/yafira/knotwork",
+      casestudy: "/knotwork",
     },
     process: {
       problem:
