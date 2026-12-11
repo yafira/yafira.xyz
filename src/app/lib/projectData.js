@@ -63,7 +63,7 @@ export const featuredWork = [
   },
   {
     title: "knotwork",
-    imageUrl: "/assets/knotwork.png",
+    imageUrl: "/assets/knotwork.gif",
     imageAlt:
       "the knotwork graph: channels as large dots with their blocks around them, joined by pink knot lines where they share a block",
     category: "code",
