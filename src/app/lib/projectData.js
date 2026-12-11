@@ -80,7 +80,7 @@ export const featuredWork = [
       problem:
         "are.na shows each channel as a list, so it's hard to see how my channels overlap, or which blocks keep turning up in more than one place.",
       approach:
-        "Each channel is a node and each block a small dot around it. When two channels hold the same block, a pink line joins them, so shared blocks become knots. The layout is a force simulation drawn on canvas. A timeline filters channels by the year they were made, a searchable index sorts them, and drift walks through one block at a time. Data comes from the are.na API, cached hourly, with a snapshot for thumbnails.",
+        "It is a network graph: each channel is a node and each block a small dot around it. When two channels hold the same block, a pink line joins them, so shared blocks become knots. The layout is force-directed, so the nodes push apart and pull together until they settle, and it is drawn on canvas. A timeline filters channels by the year they were made, a searchable index sorts them, and drift walks through one block at a time. Data comes from the are.na API, cached hourly, with a snapshot for thumbnails.",
       result:
         "A working site that maps 26 channels and 972 blocks, linked from this portfolio.",
     },
