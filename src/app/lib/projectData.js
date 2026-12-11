@@ -82,7 +82,7 @@ export const featuredWork = [
       approach:
         "It is a network graph: each channel is a node and each block a small dot around it. When two channels hold the same block, a pink line joins them, so shared blocks become knots. The layout is force-directed, so the nodes push apart and pull together until they settle, and it is drawn on canvas. A timeline filters channels by the year they were made, a searchable index sorts them, and drift walks through one block at a time. Data comes from the are.na API, cached hourly, with a snapshot for thumbnails.",
       result:
-        "A working site that maps 26 channels and 972 blocks, linked from this portfolio.",
+        "A live site that maps 26 channels and 972 blocks, at knot-work.vercel.app.",
     },
   },
   {
