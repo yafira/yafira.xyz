@@ -368,9 +368,9 @@ export default function CVPage() {
             <div className="cv-item">
               <div className="cv-meta">
                 <div className="cv-title">
-                  indie games x wearables, wearable tech workshop, co-instructor
+                  indie games x wearables, wearable tech workshop
                 </div>
-                <span className="cv-date">nov 30 · upcoming</span>
+                <span className="cv-date">nov</span>
               </div>
               <div className="cv-org">
                 <span className="cv-keep">women in games nyc ·</span>{" "}
@@ -378,8 +378,8 @@ export default function CVPage() {
               </div>
               <div className="cv-more">
                 <p className="cv-summary">
-                  co-instructing a hands-on wearable tech workshop for the women in
-                  games nyc community, as part of an evening of indie game
+                  led a hands-on wearable tech workshop for the women in games
+                  nyc community, as part of an evening of indie game
                   presentations with nyu game design days and gumbo collective.
                 </p>
               </div>
@@ -878,9 +878,27 @@ export default function CVPage() {
           <div className="cv-item">
             <div className="cv-meta">
               <div className="cv-title">
+                panelist, no free lunch: towards an electronic commons
+              </div>
+              <span className="cv-date">dec 2026</span>
+            </div>
+            <div className="cv-org">
+              <span className="cv-keep">rhizome × new museum ·</span>{" "}
+              <span className="cv-keep">new york, ny</span>
+            </div>
+            <div className="cv-more">
+              <p className="cv-summary">
+                short presentation and roundtable discussion on building an
+                electronic commons, hosted by rhizome at the new museum.
+              </p>
+            </div>
+          </div>
+          <div className="cv-item">
+            <div className="cv-meta">
+              <div className="cv-title">
                 softer nyc, diy hardware + community, co-host
               </div>
-              <span className="cv-date">dec 2026 · upcoming</span>
+              <span className="cv-date">dec 2026</span>
             </div>
             <div className="cv-org">
               <span className="cv-keep">softer × metalabel ·</span>{" "}
@@ -888,7 +906,7 @@ export default function CVPage() {
             </div>
             <div className="cv-more">
               <p className="cv-summary">
-                co-hosting softer&apos;s first nyc event with danielle paterson of
+                co-hosted softer&apos;s first nyc event with danielle paterson of
                 metalabel and dark forest os, and alanna okun: an evening on diy
                 hardware, private internets, and the role of community in building
                 softer hardware and software.
