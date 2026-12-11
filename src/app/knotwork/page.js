@@ -10,7 +10,7 @@ export default function KnotworkPage() {
     <div>
       <MobileBack />
       <iframe
-        src="https://knot-work.vercel.app"
+        src="https://knot-work.vercel.app/casestudy"
         title="knotwork, a network graph of my are.na channels"
         style={{ width: "100%", height: "calc(100vh - 80px)", border: 0 }}
       />
