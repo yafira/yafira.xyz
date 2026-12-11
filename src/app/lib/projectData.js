@@ -62,25 +62,27 @@ export const featuredWork = [
     ],
   },
   {
-    title: "alt-loom",
-    imageUrl: "/assets/alt-loom.gif",
+    title: "knotwork",
+    imageUrl: "/assets/knotwork.png",
+    imageAlt:
+      "the knotwork graph: channels as large dots with their blocks around them, joined by pink knot lines where they share a block",
     category: "code",
     description:
-      "An accessibility audit tool that flags missing or weak alt text in pasted HTML, then drafts candidates using a word-level Markov chain — the same technique behind ribbon_logic and PetalByte.",
-    stack: "Vanilla JavaScript · Markov chains",
-    tags: ["accessibility", "generative text", "web tooling"],
+      "A map of my are.na channels. Each channel is a node, each block a small dot around it, and a pink knot joins any two channels that hold the same block. Includes a year timeline, a searchable index, and drift, a view that moves through one block at a time.",
+    stack: "Next.js · Canvas · are.na API",
+    tags: ["data visualization", "interactive", "web tooling"],
     disciplines: ["design", "code"],
     links: {
-      web: "https://www.electrocutelab.com/altloom/",
-      code: "https://github.com/yafira/alt-loom",
+      web: "https://knot-work.vercel.app",
+      code: "https://github.com/yafira/knotwork",
     },
     process: {
       problem:
-        "Alt-text checkers either need to crawl a live URL (permission and CORS headaches) or lean on a vision model to actually see the image — an API dependency and a cost. Most just flag the gap and leave the blank field, which is exactly the moment someone tired types 'image' and moves on.",
+        "are.na shows each channel as a list, so it's hard to see how my channels overlap, or which blocks keep turning up in more than one place.",
       approach:
-        "Runs entirely on pasted markup, no crawling: parses the HTML client-side and flags missing alt, alt that's just the filename, and single-word alt as a general rule rather than a fixed list of bad words, so 'chart' and 'logo' both get caught, not just the obvious ones. For each flag, pulls whatever text context already exists — a figcaption, a title attribute, the filename itself — and runs it through an actual order-2 Markov chain trained on alt-text sentence structures to draft candidates. The tool says plainly, in its own UI, that it reads text and not pixels — drafts are a starting point, never a description to trust blindly.",
+        "Each channel is a node and each block a small dot around it. When two channels hold the same block, a pink line joins them, so shared blocks become knots. The layout is a force simulation drawn on canvas. A timeline filters channels by the year they were made, a searchable index sorts them, and drift walks through one block at a time. Data comes from the are.na API, cached hourly, with a snapshot for thumbnails.",
       result:
-        "A standalone accessibility tool that also makes the case that the generative-text practice and the engineering-rigor practice aren't two different skills.",
+        "A working site that maps 26 channels and 972 blocks, linked from this portfolio.",
     },
   },
   {
@@ -114,19 +116,25 @@ export const featuredWork = [
 
 export const secondaryWork = [
   {
-    title: "knotwork",
-    imageUrl: "/assets/knotwork.png",
-    imageAlt:
-      "the knotwork graph: channels as large dots with their blocks around them, joined by pink knot lines where they share a block",
+    title: "alt-loom",
+    imageUrl: "/assets/alt-loom.gif",
     category: "code",
     description:
-      "A map of my are.na channels. Each channel is a node, each block a small dot around it, and a pink knot joins any two channels that hold the same block. Includes a year timeline, a searchable index, and drift, a view that moves through one block at a time.",
-    stack: "Next.js · Canvas · are.na API",
-    tags: ["data visualization", "interactive", "web tooling"],
+      "An accessibility audit tool that flags missing or weak alt text in pasted HTML, then drafts candidates using a word-level Markov chain — the same technique behind ribbon_logic and PetalByte.",
+    stack: "Vanilla JavaScript · Markov chains",
+    tags: ["accessibility", "generative text", "web tooling"],
     disciplines: ["design", "code"],
     links: {
-      web: "https://knot-work.vercel.app",
-      code: "https://github.com/yafira/knotwork",
+      web: "https://www.electrocutelab.com/altloom/",
+      code: "https://github.com/yafira/alt-loom",
+    },
+    process: {
+      problem:
+        "Alt-text checkers either need to crawl a live URL (permission and CORS headaches) or lean on a vision model to actually see the image — an API dependency and a cost. Most just flag the gap and leave the blank field, which is exactly the moment someone tired types 'image' and moves on.",
+      approach:
+        "Runs entirely on pasted markup, no crawling: parses the HTML client-side and flags missing alt, alt that's just the filename, and single-word alt as a general rule rather than a fixed list of bad words, so 'chart' and 'logo' both get caught, not just the obvious ones. For each flag, pulls whatever text context already exists — a figcaption, a title attribute, the filename itself — and runs it through an actual order-2 Markov chain trained on alt-text sentence structures to draft candidates. The tool says plainly, in its own UI, that it reads text and not pixels — drafts are a starting point, never a description to trust blindly.",
+      result:
+        "A standalone accessibility tool that also makes the case that the generative-text practice and the engineering-rigor practice aren't two different skills.",
     },
   },
   {
