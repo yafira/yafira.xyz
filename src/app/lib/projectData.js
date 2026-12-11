@@ -201,7 +201,7 @@ export const secondaryWork = [
     category: "code",
     description:
       "A map of my are.na channels. Each channel is a node, each block a small dot around it, and a pink knot joins any two channels that hold the same block. Includes a year timeline, a searchable index, and drift, a view that moves through one block at a time.",
-    stack: "Next.js · Canvas · are.na API",
+    stack: "Next.js · Canvas · data visualization · are.na API",
     tags: ["data visualization", "interactive", "web tooling"],
     disciplines: ["design", "code"],
     links: {
