@@ -152,12 +152,12 @@ export const secondaryWork = [
       "Fluoro's press panel: loading an image, cycling ink presets, switching screens, and adjusting the print-flaw sliders",
     category: "code",
     description:
-      "Riso-fy (almost) anything. A zero-dependency browser toolkit that rebuilds the risograph process instead of faking it with a filter: per-ink separation, 1-bit screening, and multiply overprint with misregistration. Works on images via canvas, and on live web pages via CSS and SVG filters. Published on npm, so any site can add a Riso-fy button with one script tag, and this site's own Riso print theme runs on it.",
+      "Riso-fy (almost) anything. A zero-dependency browser toolkit that rebuilds the risograph process instead of faking it with a filter: per-ink separation, 1-bit screening, and multiply overprint with misregistration. Works on images and live web pages, and on short GIFs and videos through Fluoro Loop, which turns each clip into a looping riso print. Published on npm, so any site can add a Riso-fy button with one script tag.",
     stack: "Vanilla JavaScript · Canvas · SVG filters · npm",
     tags: ["creative coding", "web tooling", "generative design"],
     disciplines: ["design", "code"],
     links: {
-      web: "https://www.electrocutelab.com/fluoro/",
+      web: "https://www.fluoro.ink",
       npm: "https://www.npmjs.com/package/fluoro-riso",
       code: "https://github.com/yafira/fluoro",
     },
