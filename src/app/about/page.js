@@ -57,8 +57,7 @@ export default function AboutPage() {
         {/* Current Work */}
         <Reveal>
           <p>
-            I hold a BS in Computer Science from CUNY Lehman College and
-            recently completed my master's degree at NYU's Interactive
+            I recently completed my master's degree at NYU's Interactive
             Telecommunications Program (ITP), where I explored physical
             computing, hardware design & development, creative coding,
             fabrication, and interaction design. While there, I contributed to{" "}
@@ -71,9 +70,9 @@ export default function AboutPage() {
             </a>
             , the open source machine learning library for the web, building
             documentation tooling and researching browser-based speech-to-text.
-            My work lives at the expressive overlap of technology and art,
-            spanning web/front-end, UX/UI/product design, and playful, tactile
-            computing.
+            I also hold a BS in Computer Science from CUNY. My work lives at
+            the expressive overlap of technology and art, spanning
+            web/front-end, UX/UI/product design, and playful, tactile computing.
           </p>
         </Reveal>
 
