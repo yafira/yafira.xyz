@@ -107,7 +107,7 @@ export default function AboutPage() {
               <h2>whyicompute://</h2>
               <p>
                 Programming is my paintbrush: a way to solve puzzles, express
-                ideas, and build things that matter. I'm interested in the{" "}
+                ideas, and build things that matter. I believe in the{" "}
                 <a
                   href="https://luckysoap.com/statements/handmadeweb.html"
                   target="_blank"
@@ -115,9 +115,9 @@ export default function AboutPage() {
                 >
                   handmade web
                 </a>
-                , and the idea that the internet still has room for the amateur
-                and the strange. I'm drawn to Olia Lialina's net art, and to
-                code that doesn't have to be polished to be alive.
+                , an internet with room for the amateur and the strange. I'm
+                drawn to Olia Lialina's net art, and to code that can be rough
+                around the edges and still feel alive.
               </p>
               <PatchMark />
             </section>
@@ -128,9 +128,9 @@ export default function AboutPage() {
               <h2>feelingthroughform://</h2>
               <p>
                 Design is where I feel most at home. It's where logic and
-                emotion meet. I've always been drawn to the quiet power of
-                arrangement, detail, and color, and how they can change the way
-                an ordinary thing feels.
+                emotion meet. I pay attention to the quiet things, like
+                arrangement, detail, and color, and how they can change an
+                ordinary object.
               </p>
               <PatchMark />
             </section>
@@ -163,10 +163,10 @@ export default function AboutPage() {
               </p>
 
               <p>
-                I'm especially drawn to the hidden history of women in
-                computing, like the ENIAC programmers, and to the Jacquard loom,
-                whose punch cards are an ancestor of computer code. That lineage
-                feels close to home in my own work with textiles and circuits.
+                The hidden history of women in computing inspires me, especially
+                the ENIAC programmers. So does the Jacquard loom, whose punch
+                cards are an ancestor of computer code. That lineage runs
+                through my own work with textiles and circuits.
                 At{" "}
                 <a
                   href="https://itp.nyu.edu/"
@@ -221,9 +221,9 @@ export default function AboutPage() {
               I'm looking for roles in design engineering, UX engineering,
               product design, interaction design, and creative technology,
               especially work that brings design and code together across
-              software and hardware. I'm also drawn to e-textiles, physical
-              computing, and anywhere technology meets texture, gesture, or
-              form.
+              software and hardware. I'm happiest where technology meets
+              texture, gesture, or form, especially in e-textiles and physical
+              computing.
             </p>
           </div>
         </Reveal>
