@@ -22,8 +22,8 @@ export default function AboutPage() {
             <Image
               src="/assets/avatar.webp"
               alt="avatar illustration"
-              width={400}
-              height={400}
+              width={520}
+              height={520}
               className="avatar"
               priority
             />
