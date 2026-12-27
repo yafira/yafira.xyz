@@ -20,10 +20,10 @@ export default function AboutPage() {
         <Reveal delay={0}>
           <div className="avatar-container">
             <Image
-              src="/assets/avatar.png"
+              src="/assets/avatar.webp"
               alt="avatar illustration"
-              width={600}
-              height={600}
+              width={400}
+              height={400}
               className="avatar"
               priority
             />

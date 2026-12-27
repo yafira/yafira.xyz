@@ -823,8 +823,12 @@ html.home-locked .connector-lines {
   margin-bottom: 16px;
 }
 .avatar {
+  width: min(100%, 400px);
+  height: auto;
   border-radius: 12px;
   object-fit: cover;
+  /* skip the global multiply so the grid doesn't show through */
+  mix-blend-mode: normal;
   z-index: 2;
 }
 
