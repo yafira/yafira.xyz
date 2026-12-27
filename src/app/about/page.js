@@ -47,10 +47,10 @@ export default function AboutPage() {
         {/* Who I Am - Lead with Impact */}
         <Reveal delay={240}>
           <p className="intro-highlight">
-            I'm Yafira, a design engineer and creative technologist who builds
-            at the intersection of code, design, and human-computer interaction.
-            I create digital and physical experiences that are thoughtful,
-            functional, and a little bit magical.
+            I'm Yafira, a design engineer and creative technologist working
+            across code, design, and human-computer interaction. I make digital
+            and physical experiences that are thoughtful, functional, and a
+            little bit magical.
           </p>
         </Reveal>
 
@@ -59,7 +59,7 @@ export default function AboutPage() {
           <p>
             I recently completed my master's degree at NYU's Interactive
             Telecommunications Program (ITP), where I explored physical
-            computing, hardware design & development, creative coding,
+            computing, hardware design and development, creative coding,
             fabrication, and interaction design. While there, I contributed to{" "}
             <a
               href="https://ml5js.org"
@@ -70,24 +70,19 @@ export default function AboutPage() {
             </a>
             , the open source machine learning library for the web, building
             documentation tooling and researching browser-based speech-to-text.
-            I also hold a BS in Computer Science from CUNY. My work lives at
-            the expressive overlap of technology and art, spanning
-            web/front-end, UX/UI/product design, and playful, tactile computing.
+            I also hold a BS in Computer Science from CUNY.
           </p>
         </Reveal>
 
         {/* Philosophy */}
         <Reveal>
           <p>
-            With that computer science foundation and a lifelong passion for
-            design, I approach every project with intention and care. My focus
-            is on building intuitive, meaningful interfaces and experiences that
-            empower users, challenge norms, and embrace simplicity. Dieter Rams
-            is a huge inspiration to me—his whole body of work, not just one
-            idea, though I especially love his belief that <em>less</em> is
-            often <em>more</em>. That same spirit shows up in John Maeda's{" "}
-            <em>Laws of Simplicity</em> and Susan Kare's belief that an icon can
-            hold as much warmth as a paragraph.
+            I think like an engineer and care like a designer, and I bring both
+            to every project. I want the things I build to be intuitive, useful,
+            and simple. Dieter Rams is a huge inspiration, especially his idea
+            of <em>less, but better</em>. I see that same spirit in John
+            Maeda's <em>The Laws of Simplicity</em> and in Susan Kare's icons,
+            which can hold as much warmth as a paragraph.
           </p>
         </Reveal>
 
@@ -97,12 +92,11 @@ export default function AboutPage() {
             <section className="patch patch--wisteria">
               <h2>$ whoami</h2>
               <p>
-                I'm a visual learner, creative thinker, and detail-oriented
-                developer who thrives in imaginative environments. Whether
-                designing interfaces or soldering circuits, I care deeply about
-                clarity, craft, and user experience. I'm passionate about
-                creating tools, artifacts, and systems that translate digital
-                ideas into interactive, often physical, inventions.
+                I'm a visual learner who cares about the details. Whether I'm
+                designing an interface or soldering a circuit, I'm thinking
+                about clarity, craft, and the person using it. I love making
+                tools and objects that turn digital ideas into something you can
+                touch.
               </p>
               <PatchMark />
             </section>
@@ -112,23 +106,18 @@ export default function AboutPage() {
             <section className="patch patch--blush">
               <h2>whyicompute://</h2>
               <p>
-                {" "}
                 Programming is my paintbrush: a way to solve puzzles, express
-                ideas, and build things that matter. I see code as craft, a
-                practice of shaping the world around me in practical, poetic
-                ways. I'm interested in the{" "}
+                ideas, and build things that matter. I'm interested in the{" "}
                 <a
                   href="https://luckysoap.com/statements/handmadeweb.html"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  {" "}
                   handmade web
-                </a>{" "}
-                and the idea that the internet still has room for the handmade,
-                the amateur, the strange. I'm drawn to Olia Lialina's net art
-                and her insistence that code doesn't have to be polished to be
-                alive.
+                </a>
+                , and the idea that the internet still has room for the amateur
+                and the strange. I'm drawn to Olia Lialina's net art, and to
+                code that doesn't have to be polished to be alive.
               </p>
               <PatchMark />
             </section>
@@ -139,10 +128,9 @@ export default function AboutPage() {
               <h2>feelingthroughform://</h2>
               <p>
                 Design is where I feel most at home. It's where logic and
-                emotion meet, the art of interface at its most meaningful. I've
-                always been drawn to the quiet power of arrangement, detail, and
-                color, and how good design can turn the ordinary into something
-                magical.
+                emotion meet. I've always been drawn to the quiet power of
+                arrangement, detail, and color, and how they can change the way
+                an ordinary thing feels.
               </p>
               <PatchMark />
             </section>
@@ -156,33 +144,30 @@ export default function AboutPage() {
                 My path to tech wasn't linear. As a kid I filled notebooks with
                 poems, stories, and mood boards before I knew what a mood board
                 was. A high school writing contest sent me to London, and I
-                started dreaming of running an international print
-                magazine—writing, design, and storytelling, connecting people
-                across borders.
+                started dreaming of running an international print&nbsp;magazine.
               </p>
 
               <p>
                 That dream led me to study business and journalism, but
                 something was missing. I wanted to understand the technology
-                underneath the stories—how circuits carried information, how
-                ideas became physical objects—so I went back to school for
-                electrical engineering. Then I took my first programming class,
-                fell in love with the logic and problem-solving of code, and
-                switched to computer science.
+                underneath the stories, so I went back to school for electrical
+                engineering. Then I took my first programming class, fell in
+                love with it, and switched to computer&nbsp;science.
               </p>
 
               <p>
                 Looking back, the signs were always there: hours spent
                 customizing MySpace pages, taking electronics apart just to see
-                how they worked. I just never realized, at the time, that these
-                were things I could build a life around. They were simply things
-                I loved doing for fun. I’m especially drawn to the hidden
-                history of women in computing: the ENIAC programmers who did the
-                invisible labor of programming the first electronic
-                general-purpose computer, and the Jacquard loom weavers whose
-                punch cards became a literal ancestor of computer code. That
-                lineage feels close to home in my own exploration with textiles and
-                circuits. At{" "}
+                how they worked. I just never realized I could build a life
+                around them.
+              </p>
+
+              <p>
+                I'm especially drawn to the hidden history of women in
+                computing, like the ENIAC programmers, and to the Jacquard loom,
+                whose punch cards are an ancestor of computer code. That lineage
+                feels close to home in my own work with textiles and circuits.
+                At{" "}
                 <a
                   href="https://itp.nyu.edu/"
                   target="_blank"
@@ -190,9 +175,8 @@ export default function AboutPage() {
                 >
                   ITP
                 </a>
-                , it all finally clicked—creativity, design, engineering, and
-                computation speaking the same language, no longer a choice
-                between being creative and being technical.
+                , it all finally clicked. I no longer had to choose between
+                being creative and being technical.
               </p>
 
               <PatchMark />
@@ -203,11 +187,9 @@ export default function AboutPage() {
             <section className="patch patch--wisteria">
               <h2>tea&terminal://</h2>
               <p>
-                These days, you'll find me coding interfaces, designing playful
-                experiences, learning new tools, and always making something. In
-                my orbit: tinkering with arts and crafts, taking photos,
-                sketching ideas, experimenting in the kitchen, reviewing snacks
-                at{" "}
+                These days you'll find me learning new tools and always making
+                something. I'm usually taking photos, sketching, experimenting
+                in the kitchen, reviewing snacks at{" "}
                 <a
                   href="https://snax.blog"
                   target="_blank"
@@ -215,8 +197,8 @@ export default function AboutPage() {
                 >
                   snax
                 </a>
-                , playing chess, building odd prototypes, or tending to my side
-                project:{" "}
+                , playing chess, building odd prototypes, or working on my
+                creative practice,&nbsp;
                 <a
                   href="https://instagram.com/electrocutelab"
                   target="_blank"
@@ -236,12 +218,12 @@ export default function AboutPage() {
           <div className="opportunities-section">
             <h2>let's build something together!</h2>
             <p>
-              I'm seeking opportunities in ux engineering, design engineering,
-              product design, interaction design, creative technology,
-              especially projects that merge design and code across software
-              and/or hardware. I'm also drawn to work involving e-textiles,
-              physical computing, and tactile interaction - anywhere technology
-              meets texture, gesture, or form.
+              I'm looking for roles in design engineering, UX engineering,
+              product design, interaction design, and creative technology,
+              especially work that brings design and code together across
+              software and hardware. I'm also drawn to e-textiles, physical
+              computing, and anywhere technology meets texture, gesture, or
+              form.
             </p>
           </div>
         </Reveal>
